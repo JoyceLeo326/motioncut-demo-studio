@@ -1,0 +1,30 @@
+{
+  "name": "motioncut-demo-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency, browser-native product demo motion studio with spring-physics camera keyframes, interactive Canvas 2D composition, timed captions, and MediaRecorder WebM export.",
+  "author": "Jiarui Liu <jrleo326@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://joyceleo326.github.io/motioncut-demo-studio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoyceLeo326/motioncut-demo-studio.git"
+  },
+  "keywords": [
+    "screen-recorder",
+    "product-demo",
+    "motion-studio",
+    "canvas",
+    "mediarecorder",
+    "webm",
+    "keyframes",
+    "spring-physics",
+    "zero-dependencies"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
